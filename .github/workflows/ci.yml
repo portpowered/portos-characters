@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Manifests, hashes, licences
+    runs-on: ubuntu-latest
+    steps:
+      # No Git LFS here: every LFS file's size and SHA-256 come from its pointer.
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - name: Check characters
+        run: python3 -B scripts/characters.py check
+      - name: Unit tests
+        run: python3 -B -m unittest discover -s tests -v

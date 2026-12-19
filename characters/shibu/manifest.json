@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "shibu",
+  "name": "Shibu",
+  "about": "Cheerful and curious. Happy to help with anything.",
+  "kind": "vrm",
+  "entry": "model.vrm",
+  "files": [
+    {
+      "path": "model.vrm",
+      "bytes": 16851352,
+      "sha256": "9adf1b44e959d2688d62c2dd558e74315d6aa40e3bf8d281390b7a85dc0df9b7",
+      "role": "model",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "line-1.webm",
+      "bytes": 14377,
+      "sha256": "cd6a4445acaa04cb445329ab3157768336667064cfa33e2ee5800aff71e6e6b9",
+      "role": "voice-line",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "line-2.webm",
+      "bytes": 12432,
+      "sha256": "f52d8db3bd7996ab5b5538a3f90e2cfb6d7ad2e51dafa35c1223aee2377a9042",
+      "role": "voice-line",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "line-3.webm",
+      "bytes": 11794,
+      "sha256": "328c23bfd37fb5f2dac60e1e1d285cdd89691d11d600126106659012577feb97",
+      "role": "voice-line",
+      "license": "Apache-2.0"
+    }
+  ],
+  "vrm": {
+    "spec": "0.0",
+    "title": "千駄ヶ谷渋",
+    "expressions": [
+      "neutral",
+      "a",
+      "i",
+      "u",
+      "e",
+      "o",
+      "blink",
+      "blink_l",
+      "blink_r",
+      "angry",
+      "fun",
+      "joy",
+      "sorrow",
+      "Surprised",
+      "Extra"
+    ]
+  },
+  "voice": {
+    "id": "juniper",
+    "lines": [
+      {
+        "text": "Hey, I'm Shibu! I can turn off your lights.",
+        "file": "line-1.webm"
+      },
+      {
+        "text": "Want me to put some music on in the kitchen?",
+        "file": "line-2.webm"
+      },
+      {
+        "text": "Ask me anything. I'll hand it to Codex.",
+        "file": "line-3.webm"
+      }
+    ]
+  },
+  "license": {
+    "id": "CC0-1.0 AND Apache-2.0",
+    "redistribution": "open",
+    "notice": "NOTICE.md",
+    "summary": "pixiv's VRoid sample model, CC0 1.0; the voice samples are Port OS's, Apache-2.0."
+  },
+  "source": {
+    "url": "https://hub.vroid.com/characters/675572020956181239/models/4479743608263344465",
+    "license_url": "https://vroid.pixiv.help/hc/en-us/articles/360012381793",
+    "credit": "pixiv Inc. (VRoid Project)",
+    "imported_from": {
+      "repository": "portpowered/wifedive",
+      "commit": "a2f519e8d0ec9e7c8ebbfa9cd9d3ace9308e80ce",
+      "path": "assets/agents/shibu"
+    }
+  }
+}

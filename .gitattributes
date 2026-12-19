@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.png binary
+*.webm binary
+*.vrm binary
+# Character art (portraits, posters, VRM models) is in Git LFS. Manifests,
+# scripts and notices stay in Git, so CI checks every hash without LFS: an LFS
+# file's size and SHA-256 are in its pointer.
+characters/**/*.png filter=lfs diff=lfs merge=lfs -text
+characters/**/*.vrm filter=lfs diff=lfs merge=lfs -text

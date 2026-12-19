@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "characters": [
+    {
+      "id": "claudia",
+      "name": "Claudia",
+      "kind": "script",
+      "path": "characters/claudia",
+      "license": "LicenseRef-Claudia-Art",
+      "redistribution": "port-os-only",
+      "manifest": {
+        "bytes": 3205,
+        "sha256": "f74fe39a6eaca650a23d42ad5b2f95f2433b7528fb341504582bf24585f19fc9"
+      }
+    },
+    {
+      "id": "shibu",
+      "name": "Shibu",
+      "kind": "vrm",
+      "path": "characters/shibu",
+      "license": "CC0-1.0 AND Apache-2.0",
+      "redistribution": "open",
+      "manifest": {
+        "bytes": 2300,
+        "sha256": "77e4b977019c7bd0db7476a612c7c423e438a5b8f67adf08947639a30eaccf36"
+      }
+    },
+    {
+      "id": "shino",
+      "name": "Shino",
+      "kind": "vrm",
+      "path": "characters/shino",
+      "license": "CC0-1.0 AND Apache-2.0",
+      "redistribution": "open",
+      "manifest": {
+        "bytes": 2302,
+        "sha256": "6535727d63930141d88e6a6c6f018c3c74d46d3a033380aeab21234a341f0bfa"
+      }
+    },
+    {
+      "id": "vita",
+      "name": "Vita",
+      "kind": "vrm",
+      "path": "characters/vita",
+      "license": "CC0-1.0 AND Apache-2.0",
+      "redistribution": "open",
+      "manifest": {
+        "bytes": 2309,
+        "sha256": "289d6a9b6878072c3cc011c6cce5ec56639f9ca4638537d59833fe834213c016"
+      }
+    }
+  ]
+}

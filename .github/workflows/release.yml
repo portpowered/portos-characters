@@ -1,0 +1,41 @@
+name: Release
+
+# A tag vMAJOR.MINOR.PATCH publishes one archive per character, the release
+# index (characters.json) and SHA256SUMS. See docs/consuming.md.
+on:
+  push:
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - name: Check characters
+        run: python3 -B scripts/characters.py check
+      - name: Build archives and index
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          python3 -B scripts/characters.py release --version "${TAG#v}" --out dist \
+            --repository "$GITHUB_REPOSITORY" --commit "$GITHUB_SHA"
+          python3 -B scripts/characters.py verify dist
+          cat dist/SHA256SUMS
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          {
+            echo "Characters at \`$GITHUB_SHA\`. Verify with \`sha256sum -c SHA256SUMS\`; see docs/consuming.md."
+            echo
+            echo '```'
+            cat dist/SHA256SUMS
+            echo '```'
+          } > notes.md
+          gh release create "$TAG" dist/* --title "$TAG" --notes-file notes.md --verify-tag

@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "vita",
+  "name": "Vita",
+  "about": "Quick and precise. Keeps your agents on task.",
+  "kind": "vrm",
+  "entry": "model.vrm",
+  "files": [
+    {
+      "path": "model.vrm",
+      "bytes": 14198800,
+      "sha256": "d8eff1ed09b41afb94e30da27997560fb901dde925c813f835ab1986708521bb",
+      "role": "model",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "line-1.webm",
+      "bytes": 12752,
+      "sha256": "f1ba5d2af45cb938d65138133b54bba521b5dc5a897fcf760e00a38698c09eb7",
+      "role": "voice-line",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "line-2.webm",
+      "bytes": 10782,
+      "sha256": "3465388af85b8b40a5e0dcb691e04d4f61663c534db74cb53683ff66b1c585d4",
+      "role": "voice-line",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "line-3.webm",
+      "bytes": 14037,
+      "sha256": "803b9b74dbc0da7d0b8993f1df96b43aae4dd6e0444bd141c60ab0a6f6c04553",
+      "role": "voice-line",
+      "license": "Apache-2.0"
+    }
+  ],
+  "vrm": {
+    "spec": "0.0",
+    "title": "ヴィータ",
+    "expressions": [
+      "neutral",
+      "a",
+      "i",
+      "u",
+      "e",
+      "o",
+      "blink",
+      "blink_l",
+      "blink_r",
+      "angry",
+      "fun",
+      "joy",
+      "sorrow",
+      "Surprised",
+      "Extra"
+    ]
+  },
+  "voice": {
+    "id": "aube",
+    "lines": [
+      {
+        "text": "Hi, I'm Vita. Want me to check what's on your calendar?",
+        "file": "line-1.webm"
+      },
+      {
+        "text": "I can dim the living room for movie night.",
+        "file": "line-2.webm"
+      },
+      {
+        "text": "Your agents are done. Shall I read you the results?",
+        "file": "line-3.webm"
+      }
+    ]
+  },
+  "license": {
+    "id": "CC0-1.0 AND Apache-2.0",
+    "redistribution": "open",
+    "notice": "NOTICE.md",
+    "summary": "pixiv's VRoid sample model, CC0 1.0; the voice samples are Port OS's, Apache-2.0."
+  },
+  "source": {
+    "url": "https://hub.vroid.com/characters/6193066630030526355/models/3525604181073039892",
+    "license_url": "https://vroid.pixiv.help/hc/en-us/articles/360014900113",
+    "credit": "pixiv Inc. (VRoid Project)",
+    "imported_from": {
+      "repository": "portpowered/wifedive",
+      "commit": "a2f519e8d0ec9e7c8ebbfa9cd9d3ace9308e80ce",
+      "path": "assets/agents/vita"
+    }
+  }
+}

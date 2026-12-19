@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "shino",
+  "name": "Shino",
+  "about": "Calm and steady. Good company at the end of the day.",
+  "kind": "vrm",
+  "entry": "model.vrm",
+  "files": [
+    {
+      "path": "model.vrm",
+      "bytes": 14870776,
+      "sha256": "f11b2648e7e588ae171ad1c32e465f84e5b130b1d1789e3a3702946c0981d2a9",
+      "role": "model",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "line-1.webm",
+      "bytes": 14001,
+      "sha256": "fbdc2fb26c72d34c2bc9b322031718b6d00dd58669b1d85333a6b64ded3f5bcf",
+      "role": "voice-line",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "line-2.webm",
+      "bytes": 11937,
+      "sha256": "964c1703836f1cce2bc02a695697a87b4483fb183703055ac6f85f4c6b3a2816",
+      "role": "voice-line",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "line-3.webm",
+      "bytes": 8369,
+      "sha256": "bafac809473b883f728a7c90cf382be85463a926b3ed6502702dc203b7de5069",
+      "role": "voice-line",
+      "license": "Apache-2.0"
+    }
+  ],
+  "vrm": {
+    "spec": "0.0",
+    "title": "千駄ヶ谷篠",
+    "expressions": [
+      "neutral",
+      "a",
+      "i",
+      "u",
+      "e",
+      "o",
+      "blink",
+      "blink_l",
+      "blink_r",
+      "angry",
+      "fun",
+      "joy",
+      "sorrow",
+      "Surprised",
+      "Extra"
+    ]
+  },
+  "voice": {
+    "id": "maple",
+    "lines": [
+      {
+        "text": "Hello, I'm Shino. I'll keep an eye on your builds.",
+        "file": "line-1.webm"
+      },
+      {
+        "text": "Want me to check what's on your calendar?",
+        "file": "line-2.webm"
+      },
+      {
+        "text": "Good night. I'll turn everything off.",
+        "file": "line-3.webm"
+      }
+    ]
+  },
+  "license": {
+    "id": "CC0-1.0 AND Apache-2.0",
+    "redistribution": "open",
+    "notice": "NOTICE.md",
+    "summary": "pixiv's VRoid sample model, CC0 1.0; the voice samples are Port OS's, Apache-2.0."
+  },
+  "source": {
+    "url": "https://hub.vroid.com/characters/5860098757548846785/models/6567311261748429976",
+    "license_url": "https://vroid.pixiv.help/hc/en-us/articles/360013482714",
+    "credit": "pixiv Inc. (VRoid Project)",
+    "imported_from": {
+      "repository": "portpowered/wifedive",
+      "commit": "a2f519e8d0ec9e7c8ebbfa9cd9d3ace9308e80ce",
+      "path": "assets/agents/shino"
+    }
+  }
+}

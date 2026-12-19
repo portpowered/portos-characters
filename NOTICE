@@ -1,0 +1,17 @@
+Port OS characters
+Copyright Port OS
+
+The scripts, workflows, tests, documentation and Port OS's own voice samples
+in this repository are licensed under the Apache License, Version 2.0 (LICENSE).
+
+Each folder under characters/ carries its own NOTICE.md, which governs that
+character's art:
+
+- characters/claudia/: "Claudia" artwork by anabology (https://claudia.gallery),
+  included with the rights holder's permission for Port OS only. Not covered by
+  the Apache License; you may not reuse, modify or redistribute her art or the
+  drawing data in character.js apart from Port OS without the rights holder's
+  permission.
+- characters/vita/, characters/shibu/, characters/shino/: pixiv's VRoid sample
+  models, released by pixiv under CC0 1.0. VRoid and VRoid Hub are pixiv Inc.'s;
+  Port OS is not affiliated with or endorsed by pixiv.
