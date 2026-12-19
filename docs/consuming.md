@@ -17,6 +17,9 @@ Tag `vX.Y.Z` publishes, on the GitHub release of that tag:
 
 Download URL: `https://github.com/portpowered/portos-characters/releases/download/vX.Y.Z/<asset>`.
 
+v0.1.0: commit `09ce3b12361007042bfa5987a6fe55e9f8868c1e`, `characters.json`
+SHA-256 `bfa024565d202e6c53157405519d845f6b4092cb5ac557df465466014f1c4c88`.
+
 ## Pin a release
 
 Keep one pin file in the product's repository, reviewed like code:
@@ -90,10 +93,17 @@ requests land.
 ### portos-echo
 
 - `release/claudia.json` (the Claudia screen pack's pin, in progress): point it
-  here. `repository` → `portpowered/portos-characters`, `commit` → the commit
-  `v0.1.0`'s `characters.json` names, `directory` → `characters/claudia`,
-  `notice` → `characters/claudia/NOTICE.md`, and the `NOTICE.md` hash → that
-  file's SHA-256. Every other hash stays: her files are unchanged. Her notice
+  here. A one-file change; every other hash stays, since her files are
+  unchanged:
+
+  | Field | v0.1.0 value |
+  |---|---|
+  | `repository` | `portpowered/portos-characters` |
+  | `commit` | `09ce3b12361007042bfa5987a6fe55e9f8868c1e` (v0.1.0) |
+  | `directory` | `characters/claudia` |
+  | `notice` | `characters/claudia/NOTICE.md` |
+  | `files."NOTICE.md"` | `acba0ce6ccd7ccfe71b42dc021c484c0064e1e37fbb1a09012f58a3b73d58b20` |
+ Her notice
   keeps a `## Claudia` section (ending at the next `## ` heading) that names
   anabology, which `scripts/package_packs.py` extracts.
 - Later: one pin file in the shape above for every character Echo ships, and
